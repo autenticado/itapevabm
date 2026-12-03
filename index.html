@@ -195,6 +195,10 @@
       #sobre, #servicos, #contato { scroll-margin-top:125px; }
       .footer-inner { grid-template-columns:1fr; gap:25px; padding:36px 0; }
     }
+    .whatsapp-float { position:fixed; right:24px; bottom:24px; z-index:1000; width:62px; height:62px; border-radius:50%; display:grid; place-items:center; background:#25d366; color:#fff; text-decoration:none; box-shadow:0 10px 28px rgba(0,0,0,.25); transition:transform .18s ease,background .18s ease; }
+    .whatsapp-float:hover,.whatsapp-float:focus-visible { background:#1ebe5d; transform:translateY(-2px) scale(1.04); }
+    .whatsapp-float svg { width:34px; height:34px; fill:currentColor; }
+    @media(max-width:540px) { .whatsapp-float { right:17px; bottom:17px; width:58px; height:58px; } }
   </style>
 </head>
 <body>
@@ -214,62 +218,19 @@
         <section class="hero">
           <div class="eyebrow">Negociação simples e segura</div>
           <h1>Uma nova chance para <span>organizar sua vida financeira.</span></h1>
-          <p>Consulte suas condições de negociação de forma rápida. Para começar, informe seu CPF e confirme sua data de nascimento.</p>
+          <p>Fale com nossa equipe de atendimento de forma rápida, simples e segura.</p>
           <div class="benefits">
             <div class="benefit"><span class="check">✓</span>Consulta rápida</div>
-            <div class="benefit"><span class="check">✓</span>Validação de identidade</div>
+            <div class="benefit"><span class="check">✓</span>Atendimento personalizado</div>
             <div class="benefit"><span class="check">✓</span>Processo simplificado</div>
           </div>
         </section>
 
         <section class="card">
-          <h2>Consulte suas condições</h2>
-          <div class="subtitle">Preencha seus dados para confirmar sua identidade e continuar.</div>
-
-          <form id="consultaForm" autocomplete="off" novalidate>
-            <div class="field">
-              <label for="cpf">CPF</label>
-              <input id="cpf" name="cpf" type="text" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" aria-describedby="cpfFeedback" />
-              <div id="cpfFeedback" class="feedback"></div>
-            </div>
-
-            <div id="birthWrapper">
-              <div class="field">
-                <label for="birth">Data de nascimento</label>
-                <input id="birth" name="birth" type="text" inputmode="numeric" maxlength="10" placeholder="dd/MM/aaaa" aria-describedby="birthFeedback" />
-                <div id="birthFeedback" class="feedback"></div>
-              </div>
-            </div>
-
-            <button type="submit" id="continueBtn" disabled>Continuar</button>
-            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
-            <div class="privacy">Ao continuar, você confirma que os dados informados são seus e autoriza o uso dessas informações para identificação e atendimento.</div>
-          </form>
-
-          <div id="verifiedPanel" class="verified-panel" aria-live="polite">
-            <div class="verified-icon">✓</div>
-            <h3>Olá, <span id="verifiedName" class="verified-name">cliente</span>!</h3>
-            <p>Seus dados foram confirmados com sucesso. Escolha como deseja prosseguir.</p>
-
-            <div id="serviceChoice" class="service-choice">
-              <div class="service-choice-title">Como você deseja prosseguir?</div>
-              <p class="service-choice-subtitle">Escolha uma das opções abaixo para continuarmos seu atendimento.</p>
-
-              <button type="button" id="debtNegotiationOption" class="service-option">
-                <span class="service-icon">💬</span>
-                <span><strong>Negociação de dívidas</strong><small>Continue o atendimento com nossa equipe pelo WhatsApp.</small></span>
-              </button>
-
-              <button type="button" id="secondCopyOption" class="service-option">
-                <span class="service-icon">💠</span>
-                <span><strong>Segunda via para pagamento</strong><small>Solicite sua segunda via pelo WhatsApp.</small></span>
-              </button>
-            </div>
-
-            <a id="finalWhatsAppBtn" class="final-whatsapp-btn" href="#" target="_blank" rel="noopener">Continuar atendimento no WhatsApp</a>
-
-            <div id="negotiationStatus" class="verified-note">Selecione uma opção de atendimento.</div>
-          </div>
+          <h2>Atendimento facilitado</h2>
+          <div class="subtitle">Nossa equipe está pronta para orientar você e apresentar as opções disponíveis.</div>
+          <div class="verified-icon" aria-hidden="true">✓</div>
+          <p style="margin:0;text-align:center;color:#64716b;line-height:1.6;">Use o ícone flutuante para iniciar uma conversa.</p>
         </section>
       </main>
     </div>
@@ -285,12 +246,12 @@
       <div class="section-title">
         <small>Como funciona</small>
         <h3>Consulte de forma simples e segura</h3>
-        <p>Você informa seus dados, confirmamos sua identidade e então podemos apresentar as próximas opções disponíveis para o atendimento.</p>
+        <p>Entre em contato com nossa equipe para conhecer as opções disponíveis para o atendimento.</p>
       </div>
       <div class="steps">
-        <article class="step"><div class="number">1</div><h4>Informe seu CPF</h4><p>O CPF é validado antes de prosseguir para evitar erros de digitação e consultas incorretas.</p></article>
-        <article class="step"><div class="number">2</div><h4>Confirme seu nascimento</h4><p>A data informada é comparada com o cadastro retornado pela consulta para confirmar sua identidade.</p></article>
-        <article class="step"><div class="number">3</div><h4>Continue o atendimento</h4><p>Após a confirmação dos dados, o sistema libera a próxima etapa do processo de negociação.</p></article>
+        <article class="step"><div class="number">1</div><h4>Inicie o contato</h4><p>Use o ícone flutuante para abrir uma conversa com nossa equipe.</p></article>
+        <article class="step"><div class="number">2</div><h4>Explique sua necessidade</h4><p>Conte como podemos ajudar para receber uma orientação adequada.</p></article>
+        <article class="step"><div class="number">3</div><h4>Continue o atendimento</h4><p>Nossa equipe apresentará as próximas opções disponíveis para você.</p></article>
       </div>
     </section>
 
@@ -374,14 +335,14 @@
         <h3>Antes de continuar</h3>
       </div>
       <div class="faq">
-        <details><summary>Por que preciso informar minha data de nascimento?</summary><p>Ela é utilizada como uma segunda informação para confirmar que o CPF consultado pertence à pessoa que está realizando o atendimento.</p></details>
-        <details><summary>O que acontece se a data não conferir?</summary><p>A validação é recusada e nenhum dado cadastral adicional é apresentado na página.</p></details>
+        <details><summary>Como inicio o atendimento?</summary><p>Clique no ícone flutuante do WhatsApp para abrir uma conversa com nossa equipe.</p></details>
+        <details><summary>Preciso preencher algum dado nesta página?</summary><p>Não. O contato é iniciado diretamente pelo botão flutuante.</p></details>
       </div>
     </section>
 
   </div>
 
-  <script>
+  <script type="text/plain" id="legacy-script">
     // COLE AQUI a URL do Web App do Google Apps Script após publicar o Code.gs.
     const PROXY_URL = 'https://script.google.com/macros/s/AKfycbwI7tL-QkmmWqR1YPxhhALBurcrXW08mhRgLQy2cvOk49orX8ybPGu4-DGU_KfXnv0I/exec';
 
@@ -572,6 +533,21 @@
       abrirAtendimentoItapeva('Olá, gostaria de solicitar a segunda via para pagamento. Meu CPF é '+formatCPF(clienteValidado.cpf)+'.');
     });
 
+  </script>
+
+  <a id="whatsappFloat" class="whatsapp-float" href="#" aria-label="Iniciar atendimento pelo WhatsApp" title="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19.11 17.21c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.16 1.76 2.69 4.27 3.77.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.29M16.04 27.48h-.01a11.45 11.45 0 0 1-5.83-1.6l-.42-.25-4.34 1.14 1.16-4.23-.27-.43a11.43 11.43 0 1 1 9.71 5.37m9.74-21.18A13.67 13.67 0 0 0 16.05 2.3 13.72 13.72 0 0 0 4.17 22.87L2.23 29.95l7.24-1.9a13.72 13.72 0 0 0 6.57 1.67h.01A13.72 13.72 0 0 0 25.78 6.3"/></svg>
+  </a>
+  <script>
+    (() => {
+      const partes = [29, 106, 296, 5511];
+      const numero = ['55', partes[0] - 18, partes[1] - 10, partes[2], partes[3] + 76].join('');
+      const mensagem = 'Olá, gostaria de atendimento!';
+      document.getElementById('whatsappFloat').addEventListener('click', (event) => {
+        event.preventDefault();
+        window.open('https://wa.me/' + numero + '?text=' + encodeURIComponent(mensagem), '_blank', 'noopener,noreferrer');
+      });
+    })();
   </script>
 </body>
 </html>
